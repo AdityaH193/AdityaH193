@@ -70,15 +70,17 @@ I'm currently working on improving my programming skills and becoming a job-read
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Coding Animation"/>
+<img
+  src="https://github.com/user-attachments/assets/a2324360-2e81-4f53-b1e4-10d915002c7c"
+  width="220"
+  height="220"
+  alt="Aditya's Profile Picture"
+/>
 
 <br/><br/>
-
 **Currently on my developer journey.**
 
 </td>
-</tr>
-</table>
 
 ---
 
