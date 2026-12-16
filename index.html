@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya H — Java Full-Stack &amp; Applied AI</title>
+<meta name="description" content="Aditya H, CSE student in Bengaluru building Spring Boot backends, RAG-based AI tools and quantum optimization research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07100c; --panel:#0b1712; --line:#173a29; --line-hi:#22c55e;
+  --text:#d7e6dc; --muted:#6f8a7a; --accent:#22c55e; --accent-2:#4ade80;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"Space Grotesk",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{
+  background:radial-gradient(900px 400px at 15% -5%,#0e2a1c 0%,transparent 60%),var(--bg);
+  color:var(--text);font-family:var(--mono);font-size:14px;line-height:1.6;
+}
+.wrap{max-width:980px;margin:0 auto;padding:24px 20px 64px}
+.status{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;padding-bottom:18px}
+.status b{color:var(--accent);font-weight:500}
+h1{font-family:var(--sans);font-size:clamp(40px,8vw,72px);line-height:1;letter-spacing:-.02em;color:var(--accent);font-weight:700}
+.role{margin:12px 0 4px;font-size:15px}
+.tagline{color:var(--muted)}
+
+section{margin-top:32px}
+.sec-head{
+  display:flex;justify-content:space-between;align-items:center;
+  border:1px solid var(--line);background:var(--panel);
+  padding:10px 16px;border-radius:8px;margin-bottom:14px;
+}
+.sec-head h2{font-size:13px;font-weight:500;color:var(--accent)}
+.sec-head span{font-size:11px;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.wide{grid-column:1/-1}
+.card{
+  border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:18px;
+  transition:border-color .15s;
+}
+a.card{display:block;color:inherit;text-decoration:none}
+a.card:hover,a.card:focus-visible{border-color:var(--line-hi);outline:none}
+.card h3{font-family:var(--sans);font-size:20px;color:var(--accent-2);font-weight:700}
+.card .sub{font-size:12px;color:var(--text);margin:2px 0 8px}
+.card p{font-size:12px;color:var(--muted)}
+.card .date{font-size:11px;color:var(--muted);float:right}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-size:10px;border:1px solid var(--line);color:var(--muted);padding:1px 8px;border-radius:4px}
+
+.about-lead{font-family:var(--sans);font-size:26px;line-height:1.15;font-weight:700}
+.about-lead em{font-style:normal;color:var(--accent)}
+.facts{list-style:none;margin-top:14px;display:grid;gap:10px}
+.facts li{border:1px solid var(--line);border-radius:6px;padding:10px 12px;font-size:12px}
+.facts li b{display:block;color:var(--accent-2);font-weight:500}
+.facts li span{color:var(--muted)}
+.kv{display:grid;grid-template-columns:90px 1fr;gap:6px 12px;font-size:12px}
+.kv dt{color:var(--muted)} .kv dd{margin:0}
+.cursor{display:inline-block;width:8px;height:14px;background:var(--accent);vertical-align:-2px;animation:blink 1.1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+
+.stats{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}
+.stats img{max-width:100%;height:auto;border-radius:6px}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.steps h3{font-size:14px;color:var(--text);font-family:var(--mono);font-weight:500}
+.steps h3 b{color:var(--accent);margin-right:8px}
+
+.contact{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.contact a{
+  text-align:center;padding:12px;border:1px solid var(--line);border-radius:999px;
+  color:var(--accent-2);text-decoration:none;background:var(--panel);
+}
+.contact a:hover,.contact a:focus-visible{border-color:var(--line-hi);outline:none}
+
+@media (max-width:720px){
+  .grid,.steps{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){.cursor{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="status"><span><b>●</b> online</span><span>github.com/AdityaH193</span></div>
+
+  <header>
+    <h1>Aditya H</h1>
+    <p class="role">CSE Student &nbsp;·&nbsp; Java Full-Stack &nbsp;·&nbsp; Applied AI</p>
+    <p class="tagline">I build backend systems and AI-powered tools.</p>
+  </header>
+
+  <section id="about">
+    <div class="sec-head"><h2>About</h2><span>who I am, in brief</span></div>
+    <div class="grid">
+      <div class="card">
+        <p class="about-lead">Learn it, build it,<br><em>and make it work.</em></p>
+        <p style="margin-top:10px">I'm a Computer Science student in Bengaluru. I build REST backends with Spring Boot, chat interfaces with Next.js, and I'm exploring AI retrieval and quantum optimization.</p>
+        <ul class="facts">
+          <li><b>Backend</b><span>Java, Spring Boot, JPA/Hibernate, MySQL</span></li>
+          <li><b>Frontend</b><span>Next.js, React, JavaScript, HTML/CSS</span></li>
+          <li><b>AI &amp; Quantum</b><span>RAG, vector search, TF-IDF, Qiskit</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Aditya H</h3>
+        <dl class="kv" style="margin-top:12px">
+          <dt>education</dt><dd>B.E. CSE, 2023 – 2027</dd>
+          <dt>college</dt><dd>K S School of Engineering and Management</dd>
+          <dt>location</dt><dd>Bengaluru, India</dd>
+          <dt>languages</dt><dd>Java · Python · JavaScript · SQL</dd>
+          <dt>tools</dt><dd>Git · GitHub · VS Code · Eclipse</dd>
+        </dl>
+        <p style="margin-top:14px"><span style="color:var(--accent)">$</span> whoami <span class="cursor"></span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="sec-head"><h2>Projects</h2><span>things I've built</span></div>
+    <div class="grid">
+      <a class="card" href="https://github.com/AdityaH193/DevPilot">
+        <span class="date">Nov 2026</span>
+        <h3>DevPilot</h3><div class="sub">AI-powered codebase assistant.</div>
+        <p>Signs in with GitHub OAuth, syncs repositories and indexes code through a RAG pipeline. A Next.js chat streams answers over SSE with source code citations.</p>
+        <div class="tags"><span>Java</span><span>Spring Boot</span><span>JPA</span><span>Next.js</span><span>RAG</span><span>Vector Search</span></div>
+      </a>
+      <a class="card" href="https://github.com/AdityaH193/Library-Management-System">
+        <span class="date">Aug 2026</span>
+        <h3>Library Management</h3><div class="sub">REST API for books, members and borrowing.</div>
+        <p>Handles CRUD, transactions, availability and fine calculation. Includes a book recommender built from scratch with TF-IDF and cosine similarity.</p>
+        <div class="tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span><span>JPA</span></div>
+      </a>
+      <a class="card wide" href="https://github.com/AdityaH193/Quantum-Energy-Optimization">
+        <span class="date">Jul 2026 – Present</span>
+        <h3>Hybrid Quantum-Classical Optimization</h3><div class="sub">Energy distribution modeled as a Travelling Salesman Problem.</div>
+        <p>Compares classical optimization algorithms with QAOA, then visualizes and analyzes their performance. Published as a research paper on the hybrid approach and findings.</p>
+        <div class="tags"><span>Python</span><span>Qiskit</span><span>QAOA</span><span>Research</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section id="activity">
+    <div class="sec-head"><h2>Activity</h2><span>live from GitHub</span></div>
+    <div class="card stats">
+      <img alt="GitHub stats for AdityaH193" src="https://github-readme-stats.vercel.app/api?username=AdityaH193&show_icons=true&theme=dark&bg_color=0b1712&title_color=22c55e&icon_color=22c55e&text_color=d7e6dc&border_color=173a29&hide_border=false">
+      <img alt="Top languages for AdityaH193" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaH193&layout=compact&theme=dark&bg_color=0b1712&title_color=22c55e&text_color=d7e6dc&border_color=173a29">
+    </div>
+  </section>
+
+  <section id="principles">
+    <div class="sec-head"><h2>Principles</h2><span>how I work</span></div>
+    <div class="steps">
+      <div class="card"><h3><b>01</b>Make it work first</h3><p>Get a working version running, then refine it.</p></div>
+      <div class="card"><h3><b>02</b>Keep the design clean</h3><p>Clear layers and OOP structure make code easy to change.</p></div>
+      <div class="card"><h3><b>03</b>Check before trusting</h3><p>Compare results and test behavior before drawing conclusions.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="sec-head"><h2>Contact</h2><span>let's talk</span></div>
+    <nav class="contact">
+      <a href="https://github.com/AdityaH193">GitHub</a>
+      <a href="https://linkedin.com/in/aditya-h911">LinkedIn</a>
+      <a href="mailto:adityah2212@gmail.com">Email</a>
+      <a href="Aditya_Resume.pdf">Resume</a>
+    </nav>
+  </section>
+
+</div>
+</body>
+</html>
